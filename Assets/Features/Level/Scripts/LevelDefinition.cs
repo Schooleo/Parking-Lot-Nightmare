@@ -1,0 +1,24 @@
+using UnityEngine;
+
+namespace Assets.Features.Level.Scripts
+{
+    [CreateAssetMenu(fileName = "Level_NN", menuName = "Data/Level", order = 2)]
+    public class LevelDefinition : ScriptableObject
+    {
+        [SerializeField] private int _index = 0;
+        public int Index => _index;
+
+        [SerializeField] private int _width = 0;
+        public int Width => _width;
+
+        [SerializeField] private int _height = 0;
+        public int Height => _height;
+
+        [SerializeField] private CellDefinition[] _cells = new CellDefinition[0];
+
+        public CellDefinition GetCell(int x, int y)
+        {
+            return _cells[y * _width + x];
+        }
+    }
+}

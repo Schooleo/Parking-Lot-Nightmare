@@ -1,0 +1,15 @@
+using Assets.Core.Enums;
+using UnityEngine;
+
+namespace Assets.Features.Level.Scripts
+{
+    [CreateAssetMenu(fileName = "Cell_Type", menuName = "Data/Cell", order = 1)]
+    public class CellDefinition : ScriptableObject
+    {
+        [SerializeField] private CellType _cellType;
+        public CellType CellType => _cellType;
+
+        [SerializeField] private CarColor _carColor;
+        public CarColor CarColor => _carColor;
+    }
+}
