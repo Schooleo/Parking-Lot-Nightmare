@@ -11,8 +11,6 @@ namespace Assets.Features.Managers.Scripts
         [SerializeField] private List<LevelDefinition> _levels;
         [SerializeField] private TMP_Dropdown _levelDropdown;
 
-        public LevelDefinition SelectedLevel { get; private set; }
-
         private void Start()
         {
             _levelDropdown.ClearOptions();
@@ -30,7 +28,7 @@ namespace Assets.Features.Managers.Scripts
 
             if (_levels.Count > 0)
             {
-                SelectedLevel = _levels[0];
+                GameManager.Instance.UpdateSelectedLevel(_levels[0]);
             }
         }
 
@@ -40,9 +38,10 @@ namespace Assets.Features.Managers.Scripts
             if (levelIdx < 0 || levelIdx >= _levels.Count) return;
             if (levelIdx != _levels[levelIdx].Index) return;
 
-            SelectedLevel = _levels[levelIdx];
+            GameManager.Instance.UpdateSelectedLevel(_levels[levelIdx]);
         }
 
+        public void StartGame() => GameManager.Instance.StartGame();
         public void QuitGame() => GameManager.Instance.QuitGame();
     }
 }

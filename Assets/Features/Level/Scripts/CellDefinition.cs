@@ -3,7 +3,7 @@ using UnityEngine;
 
 namespace Assets.Features.Level.Scripts
 {
-    [CreateAssetMenu(fileName = "Cell_Type", menuName = "Data/Cell", order = 1)]
+    [CreateAssetMenu(fileName = "Cell_Type", menuName = "Level/Cell Definition", order = 1)]
     public class CellDefinition : ScriptableObject
     {
         [SerializeField] private CellType _cellType;

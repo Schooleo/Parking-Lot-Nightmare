@@ -1565,7 +1565,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1464455966}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 864584036}
+        m_TargetAssemblyTypeName: Assets.Features.Managers.Scripts.MenuManager, Assembly-CSharp
+        m_MethodName: StartGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1464455966
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2031,9 +2043,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3ecdce5ffef78e74baf36c833c01eec3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
+  _mainMenuIdx: 0
+  _gameLevelIdx: 1
   _levelStarted: {fileID: 11400000, guid: ba92ab45df1cb524ea8fad5324b33bda, type: 2}
   _levelPaused: {fileID: 11400000, guid: 560e7191aad8b034e95008181a659505, type: 2}
   _levelWon: {fileID: 11400000, guid: 28279fac246679c4ab7ff246ca4ab4f5, type: 2}
+  _menuLoaded: {fileID: 11400000, guid: 99e51d014d9d6554db4e5d3904479210, type: 2}
 --- !u!1 &1761507373
 GameObject:
   m_ObjectHideFlags: 0

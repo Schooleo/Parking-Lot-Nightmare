@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace Assets.Features.Level.Scripts
 {
-    [CreateAssetMenu(fileName = "Level_NN", menuName = "Data/Level", order = 2)]
+    [CreateAssetMenu(fileName = "Level_NN", menuName = "Level/Level Definition", order = 0)]
     public class LevelDefinition : ScriptableObject
     {
         [SerializeField] private int _index = 0;

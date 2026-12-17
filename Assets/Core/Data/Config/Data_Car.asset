@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eea8fcbead6e1dd4e959ce11a4e222cc, type: 3}
+  m_Name: Data_Car
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Car.Scripts.CarDefinition
+  _baseSpeed: 10
+  _defaultTone: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  _redTone: {r: 1, g: 0, b: 0, a: 1}
+  _blueTone: {r: 0.1176471, g: 0.5647059, b: 1, a: 1}
+  _greenTone: {r: 0.6784314, g: 1, b: 0.18431373, a: 1}
+  _yellowTone: {r: 1, g: 0.9333334, b: 0.5490196, a: 1}
+  _purpleTone: {r: 0.4, g: 0.2, b: 0.6, a: 1}

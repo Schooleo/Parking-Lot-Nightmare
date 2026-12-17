@@ -6,12 +6,13 @@ namespace Assets.Features.Car.Scripts
     {
         private CarController _car;
 
-        [SerializeField] private float _moveSpeed = 10f;
+        private float _moveSpeed = 10f;
         public Vector2 LookDirection { get; private set; } = Vector2.down;
 
         public void Initialize(CarController car)
         {
             _car = car;
+            _moveSpeed = _car.Data.BaseSpeed;
         }
     }
 }

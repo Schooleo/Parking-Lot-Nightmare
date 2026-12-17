@@ -690,7 +690,7 @@ SpriteRenderer:
   m_SortingOrder: 10
   m_MaskInteraction: 2
   m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Color: {r: 0.5019608, g: 0.5019608, b: 0.5019608, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1137,6 +1137,7 @@ GameObject:
   - component: {fileID: 1152046501515976023}
   - component: {fileID: 5428088178393738385}
   - component: {fileID: 761769767477629041}
+  - component: {fileID: 3922208454748672315}
   m_Layer: 0
   m_Name: Car
   m_TagString: Untagged
@@ -1246,6 +1247,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Car.Scripts.CarController
   _animator: {fileID: 4258247213586261499}
+  _data: {fileID: 11400000, guid: f93f33417ebfa5d45b43a1ca14394110, type: 2}
 --- !u!114 &5428088178393738385
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1271,6 +1273,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6f89033731d833a4da285490bf255033, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Car.Scripts.CarAnimation
+--- !u!114 &3922208454748672315
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5602166548723039544}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e658883249289ef409f373f518904a00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Car.Scripts.CarVisuals
+  _carSprite: {fileID: 1691831595224171251}
 --- !u!1 &5715538958229853792
 GameObject:
   m_ObjectHideFlags: 0

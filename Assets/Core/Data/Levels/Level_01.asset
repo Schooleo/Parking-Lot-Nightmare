@@ -13,31 +13,15 @@ MonoBehaviour:
   m_Name: Level_01
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Level.Scripts.LevelDefinition
   _index: 0
-  _width: 5
-  _height: 5
+  _width: 3
+  _height: 3
   _cells:
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
   - {fileID: 11400000, guid: b5884c35c88c31345874be6ad7b66acf, type: 2}
   - {fileID: 11400000, guid: b5884c35c88c31345874be6ad7b66acf, type: 2}
   - {fileID: 11400000, guid: b5884c35c88c31345874be6ad7b66acf, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
-  - {fileID: 11400000, guid: 7cc6dea82754db142ac6ad931aa052d2, type: 2}
+  - {fileID: 11400000, guid: 684575b372c4ba6468811aeee6cba345, type: 2}
+  - {fileID: 11400000, guid: 684575b372c4ba6468811aeee6cba345, type: 2}
+  - {fileID: 11400000, guid: 684575b372c4ba6468811aeee6cba345, type: 2}
