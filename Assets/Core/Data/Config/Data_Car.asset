@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eea8fcbead6e1dd4e959ce11a4e222cc, type: 3}
   m_Name: Data_Car
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Car.Scripts.CarDefinition
-  _baseSpeed: 10
+  _baseSpeed: 5
   _defaultTone: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   _redTone: {r: 1, g: 0, b: 0, a: 1}
   _blueTone: {r: 0.1176471, g: 0.5647059, b: 1, a: 1}

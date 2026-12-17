@@ -1,7 +1,6 @@
 using Assets.Core.Enums;
 using Assets.Features.Car.Scripts;
 using Assets.Features.Level.Scripts;
-using Assets.Features.Managers.Scripts;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -11,6 +10,7 @@ namespace Assets.Features.Board.Scripts
     public class BoardView : MonoBehaviour
     {
         private Grid _grid;
+        public Grid Grid => _grid;
 
         private Vector2 _boardSize;
         public Vector2 BoardSize => _boardSize;
@@ -28,9 +28,10 @@ namespace Assets.Features.Board.Scripts
         [SerializeField] private Transform _wallsRoot;
         [SerializeField] private GameObject _wallPrefab;
 
-        public void Initialize(LevelDefinition level)
+        public Dictionary<Vector3Int, CarController> Initialize(LevelDefinition level)
         {
             _grid = GetComponent<Grid>();
+            Dictionary<Vector3Int, CarController> carsDict = new();
 
             SetBoardSize(level.Width, level.Height);
             for (int y = 0; y < _boardSize.y; y++)
@@ -42,7 +43,7 @@ namespace Assets.Features.Board.Scripts
                     if (cell == null || cell.CellType == CellType.None) continue;
                     if (cell.CellType == CellType.Car)
                     {
-                        SpawnCar(new(x, y), cell.CarColor);
+                        carsDict.Add(new(x, y), SpawnCar(new(x, y), cell.CarColor));
                     }
                     else
                     {
@@ -50,6 +51,8 @@ namespace Assets.Features.Board.Scripts
                     }
                 }
             }
+
+            return carsDict;
         }
 
         public void SetBoardSize(int width, int height)
@@ -69,23 +72,31 @@ namespace Assets.Features.Board.Scripts
             _boardBorder.size = BoardSize + _borderWidth;
         }
 
-        private void SpawnCar(Vector3Int cellPos, CarColor color)
+        private CarController SpawnCar(Vector3Int cellPos, CarColor color)
         {
+            Vector3 worldPos = _grid.GetCellCenterWorld(cellPos);
+            worldPos.z = 0f;
+
             CarController car = Instantiate(
                 _carPrefab,
-                _grid.GetCellCenterWorld(cellPos),
+                worldPos,
                 Quaternion.identity,
                 _carsRoot
             ).GetComponent<CarController>();
 
             car.SetColor(color);
+
+            return car;
         }
 
         private void SpawnWall(Vector3Int cellPos)
         {
+            Vector3 worldPos = _grid.GetCellCenterWorld(cellPos);
+            worldPos.z = 0f;
+
             Instantiate(
                 _wallPrefab,
-                _grid.GetCellCenterWorld(cellPos),
+                worldPos,
                 Quaternion.identity,
                 _wallsRoot
             );

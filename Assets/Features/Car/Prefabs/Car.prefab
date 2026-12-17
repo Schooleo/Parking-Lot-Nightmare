@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8974134189186020259}
   - component: {fileID: 8129659722538378376}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel FR
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -107,7 +107,8 @@ GameObject:
   m_Component:
   - component: {fileID: 7795418767986880648}
   - component: {fileID: 4416993581987468630}
-  m_Layer: 0
+  - component: {fileID: 1191679863967524757}
+  m_Layer: 3
   m_Name: Left Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -193,6 +194,82 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &1191679863967524757
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1368039521071308064}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+  m_ComponentVersion: 4
+  m_LightType: 3
+  m_BlendStyleIndex: 0
+  m_Light2DProvider:
+    rid: -2
+  m_SelectionSources:
+    rid: 6525555719582777533
+  m_FalloffIntensity: 0.8
+  m_Color: {r: 0.9960785, g: 0.8431373, b: 0, a: 1}
+  m_Intensity: 50
+  m_LightVolumeIntensity: 1
+  m_LightVolumeEnabled: 1
+  m_ApplyToSortingLayers: 00000000i
+  m_LightCookieSprite: {fileID: 0}
+  m_DeprecatedPointLightCookieSprite: {fileID: 0}
+  m_LightOrder: 0
+  m_AlphaBlendOnOverlap: 0
+  m_OverlapOperation: 0
+  m_NormalMapDistance: 3
+  m_NormalMapQuality: 2
+  m_UseNormalMap: 0
+  m_ShadowsEnabled: 1
+  m_ShadowIntensity: 0.75
+  m_ShadowSoftness: 0.3
+  m_ShadowSoftnessFalloffIntensity: 0.5
+  m_ShadowVolumeIntensityEnabled: 0
+  m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_LocalBounds:
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
+  m_PointLightInnerAngle: 0
+  m_PointLightOuterAngle: 30
+  m_PointLightInnerRadius: 0
+  m_PointLightOuterRadius: 0.5
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.5
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: -0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: 0.5, z: 0}
+  - {x: -0.5, y: 0.5, z: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 6525555719582777533
+      type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_SelectedHashCode: 3
+        m_SelectedSource:
+          rid: -2
+        m_Provider2DCache:
+          rid: 6525555719582777534
+    - rid: 6525555719582777534
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
 --- !u!1 &1620574593712997166
 GameObject:
   m_ObjectHideFlags: 0
@@ -203,7 +280,7 @@ GameObject:
   m_Component:
   - component: {fileID: 43778322673039406}
   - component: {fileID: 8523480308982288890}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Tint
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -299,7 +376,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7235250404560115649}
   - component: {fileID: 7888815910607907423}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Border
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -395,7 +472,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7960235586826701938}
   - component: {fileID: 2873744825385628746}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel BR
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -492,7 +569,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1668604505331373282}
   - component: {fileID: 2822534952119805836}
-  m_Layer: 0
+  - component: {fileID: 5581796369371246782}
+  m_Layer: 3
   m_Name: Right Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -578,6 +656,82 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!114 &5581796369371246782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3359229689477039601}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.Light2D
+  m_ComponentVersion: 4
+  m_LightType: 3
+  m_BlendStyleIndex: 0
+  m_Light2DProvider:
+    rid: -2
+  m_SelectionSources:
+    rid: 6525555719582777533
+  m_FalloffIntensity: 0.8
+  m_Color: {r: 0.9960785, g: 0.8431373, b: 0, a: 1}
+  m_Intensity: 50
+  m_LightVolumeIntensity: 1
+  m_LightVolumeEnabled: 1
+  m_ApplyToSortingLayers: 00000000i
+  m_LightCookieSprite: {fileID: 0}
+  m_DeprecatedPointLightCookieSprite: {fileID: 0}
+  m_LightOrder: 0
+  m_AlphaBlendOnOverlap: 0
+  m_OverlapOperation: 0
+  m_NormalMapDistance: 3
+  m_NormalMapQuality: 2
+  m_UseNormalMap: 0
+  m_ShadowsEnabled: 1
+  m_ShadowIntensity: 0.75
+  m_ShadowSoftness: 0.3
+  m_ShadowSoftnessFalloffIntensity: 0.5
+  m_ShadowVolumeIntensityEnabled: 0
+  m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_LocalBounds:
+    m_Center: {x: 0, y: -0.00000011920929, z: 0}
+    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
+  m_PointLightInnerAngle: 0
+  m_PointLightOuterAngle: 30
+  m_PointLightInnerRadius: 0
+  m_PointLightOuterRadius: 0.5
+  m_ShapeLightParametricSides: 5
+  m_ShapeLightParametricAngleOffset: 0
+  m_ShapeLightParametricRadius: 1
+  m_ShapeLightFalloffSize: 0.5
+  m_ShapeLightFalloffOffset: {x: 0, y: 0}
+  m_ShapePath:
+  - {x: -0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: -0.5, z: 0}
+  - {x: 0.5, y: 0.5, z: 0}
+  - {x: -0.5, y: 0.5, z: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 6525555719582777533
+      type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_SelectedHashCode: 3
+        m_SelectedSource:
+          rid: -2
+        m_Provider2DCache:
+          rid: 6525555719582777534
+    - rid: 6525555719582777534
+      type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_Cache: []
 --- !u!1 &3428917258985624595
 GameObject:
   m_ObjectHideFlags: 0
@@ -589,7 +743,7 @@ GameObject:
   - component: {fileID: 7660012815515459954}
   - component: {fileID: 4258247213586261499}
   - component: {fileID: 1691831595224171251}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Visuals
   m_TagString: Untagged
   m_Icon: {fileID: -5397416234189338067, guid: 0000000000000000d000000000000000, type: 0}
@@ -609,7 +763,6 @@ RectTransform:
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 3867675720789830607}
-  - {fileID: 5825702495421388253}
   - {fileID: 2824398247084876000}
   m_Father: {fileID: 4731479690481595029}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 180}
@@ -709,7 +862,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3867675720789830607}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Head Lights
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -730,6 +883,7 @@ RectTransform:
   m_Children:
   - {fileID: 7795418767986880648}
   - {fileID: 1668604505331373282}
+  - {fileID: 5825702495421388253}
   m_Father: {fileID: 7660012815515459954}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 1}
@@ -747,7 +901,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5016591559142139610}
   - component: {fileID: 1182682638652358080}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel  BL
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -844,7 +998,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6355455785536080731}
   - component: {fileID: 7437846815289273480}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheel FL
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -941,7 +1095,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7441105922025979567}
   - component: {fileID: 7203300243850433179}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Border
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1037,7 +1191,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6790306646688185216}
   - component: {fileID: 4094165561795333236}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Border
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1138,7 +1292,7 @@ GameObject:
   - component: {fileID: 5428088178393738385}
   - component: {fileID: 761769767477629041}
   - component: {fileID: 3922208454748672315}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Car
   m_TagString: Untagged
   m_Icon: {fileID: 4422084297763085224, guid: 0000000000000000d000000000000000, type: 0}
@@ -1260,7 +1414,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 38b890e4b16d5b841aec16b7ec9e7955, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Car.Scripts.CarMovement
-  _moveSpeed: 10
 --- !u!114 &761769767477629041
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1296,7 +1449,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2619669820429749668}
   - component: {fileID: 3600185000132918310}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Border
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1391,7 +1544,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2824398247084876000}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Wheels
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1431,7 +1584,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5825702495421388253}
   - component: {fileID: 5183414956117242163}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Front Mirror
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1447,15 +1600,15 @@ RectTransform:
   m_GameObject: {fileID: 8417718829480437585}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.7, y: 0.2, z: 1}
+  m_LocalScale: {x: 0.70000005, y: 0.2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 43778322673039406}
-  m_Father: {fileID: 7660012815515459954}
+  m_Father: {fileID: 3867675720789830607}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0.25}
+  m_AnchoredPosition: {x: 0, y: -0.54999995}
   m_SizeDelta: {x: 1, y: 1}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &5183414956117242163

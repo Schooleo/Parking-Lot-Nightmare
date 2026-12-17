@@ -1,12 +1,13 @@
 # AI Usage Log - 15/12/2026 to 17/12/2026
 
-| Việc     | Công cụ | AI làm gì                                                        | Bạn phải sửa gì                            |
-| -------- | ------- | ---------------------------------------------------------------- | ------------------------------------------ |
-| Tìm hiểu | ChatGPT | Đề xuất Reverse BFS để xác định trạng thái và đường đi của xe.   | Triển khai và kiểm thử thuật toán.         |
-| Tìm hiểu | ChatGPT | Đề xuất kiến trúc tách biệt dữ liệu, logic và hiển thị.          | Điều chỉnh theo phạm vi dự án.             |
-| Tìm hiểu | ChatGPT | Đề xuất ScriptableObject cho LevelDefinition và CellDefinition.  | Thiết kế cấu trúc dữ liệu.                 |
-| Tìm hiểu | ChatGPT | Hướng dẫn sử dụng Grid component và chuyển đổi tọa độ.           | Tích hợp vào Scene.                        |
-| Tìm hiểu | ChatGPT | Hướng dẫn Custom Inspector với lưới động W × H.                  | Điều chỉnh code, xử lý resize và kiểm thử. |
+| Việc     | Công cụ | AI làm gì                                                       | Bạn phải sửa gì                         |
+| -------- | ------- | --------------------------------------------------------------- | --------------------------------------- |
+| Tìm hiểu | ChatGPT | Đề xuất Reverse BFS để xác định trạng thái và đường đi của xe.  | Triển khai và kiểm thử thuật toán.      |
+| Tìm hiểu | ChatGPT | Đề xuất kiến trúc tách biệt dữ liệu, logic và hiển thị.         | Điều chỉnh theo phạm vi dự án.          |
+| Tìm hiểu | ChatGPT | Đề xuất ScriptableObject cho LevelDefinition và CellDefinition. | Thiết kế cấu trúc dữ liệu.              |
+| Tìm hiểu | ChatGPT | Hướng dẫn sử dụng Grid component và chuyển đổi tọa độ.          | Tích hợp vào Scene.                     |
+| Tìm hiểu | ChatGPT | Hướng dẫn Custom Inspector với lưới động W × H.                 | Điều chỉnh code, xử lý resize và format |
+| Tìm hiểu | ChatGPT | Đề xuất truy xuất đường đi ngắn nhất từ distance field.         | Triển khai và kiểm thử đường đi.        |
 
 ## Lý do giới hạn phạm vi sử dụng AI
 

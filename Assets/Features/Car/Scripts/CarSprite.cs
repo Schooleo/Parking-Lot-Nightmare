@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace Assets.Features.Car.Scripts
 {
-    public class CarVisuals : MonoBehaviour
+    public class CarSprite : MonoBehaviour
     {
         private CarController _car;
 
