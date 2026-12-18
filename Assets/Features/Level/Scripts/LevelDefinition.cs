@@ -14,6 +14,9 @@ namespace Assets.Features.Level.Scripts
         [SerializeField] private int _height = 0;
         public int Height => _height;
 
+        [SerializeField] private int _barCapacity = 3;
+        public int BarCapacity => _barCapacity;
+
         [SerializeField] private CellDefinition[] _cells = new CellDefinition[0];
 
         public CellDefinition GetCell(int x, int y)

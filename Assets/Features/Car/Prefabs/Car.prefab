@@ -1414,6 +1414,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 38b890e4b16d5b841aec16b7ec9e7955, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Car.Scripts.CarMovement
+  _reachDifference: 0.1
 --- !u!114 &761769767477629041
 MonoBehaviour:
   m_ObjectHideFlags: 0

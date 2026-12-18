@@ -85,6 +85,7 @@ namespace Assets.Features.Board.Scripts
             ).GetComponent<CarController>();
 
             car.SetColor(color);
+            car.gameObject.name = "Car_" + new Vector2Int(cellPos.x, cellPos.y).ToString();
 
             return car;
         }
@@ -99,7 +100,7 @@ namespace Assets.Features.Board.Scripts
                 worldPos,
                 Quaternion.identity,
                 _wallsRoot
-            );
+            ).name = "Wall_" + ((Vector2Int)cellPos).ToString();
         }
     }
 }

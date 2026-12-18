@@ -11,5 +11,8 @@ namespace Assets.Features.Level.Scripts
 
         [SerializeField] private CarColor _carColor;
         public CarColor CarColor => _carColor;
+
+        [SerializeField] private Sprite _sprite;
+        public Sprite Sprite => _sprite;
     }
 }

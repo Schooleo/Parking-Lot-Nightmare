@@ -14,3 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Features.Level.Scripts.CellDefinition
   _cellType: 1
   _carColor: 3
+  _sprite: {fileID: 21300000, guid: d88961c2642714f468df5df9c66500d0, type: 3}

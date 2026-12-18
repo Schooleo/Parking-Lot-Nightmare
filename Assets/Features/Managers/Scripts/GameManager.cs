@@ -3,6 +3,8 @@ using Assets.Features.Managers.Base;
 using UnityEngine;
 using Assets.Features.Level.Scripts;
 using UnityEngine.SceneManagement;
+using System.Collections.Generic;
+
 
 #if UNITY_EDITOR
 using UnityEditor;
@@ -20,14 +22,32 @@ namespace Assets.Features.Managers.Scripts
         [SerializeField] private GameEvent _levelWon;
         [SerializeField] private GameEvent _menuLoaded;
 
+        [SerializeField] private List<LevelDefinition> _levels;
+        public List<LevelDefinition> Levels => _levels;
         public LevelDefinition SelectedLevel { get; private set; }
+        public int SelectedIdx { get; private set; } = -1;
 
         public bool HasGameStarted { get; private set; } = false;
         public bool IsGamePaused { get; private set; } = false;
 
-        public void UpdateSelectedLevel(LevelDefinition level) => SelectedLevel = level;
+        public override void Initialize()
+        {
+            base.Initialize();
 
-        public void StartGame()
+            if (_levels.Count > 0 && SelectedIdx < 0)
+            {
+                SelectedIdx = 0;
+                SelectedLevel = _levels[0];
+            }
+        }
+
+        public void UpdateSelectedLevel(int idx)
+        {
+            SelectedIdx = idx;
+            SelectedLevel = _levels[idx];
+        }
+
+        public void StartLevel()
         {
             _levelStarted.Raise();
             SceneManager.LoadScene(_gameLevelIdx, LoadSceneMode.Single);
@@ -46,6 +66,13 @@ namespace Assets.Features.Managers.Scripts
             {
                 Time.timeScale = 1f;
             }
+        }
+
+        public void StartNextLevel()
+        {
+            SelectedIdx = (SelectedIdx + 1) % _levels.Count;
+            SelectedLevel = _levels[SelectedIdx];
+            StartLevel();
         }
 
         public void LoadMainMenu()

@@ -8,11 +8,12 @@ namespace Assets.Features.Managers.Scripts
 {
     public class MenuManager : BaseManager<MenuManager>
     {
-        [SerializeField] private List<LevelDefinition> _levels;
+        private List<LevelDefinition> _levels;
         [SerializeField] private TMP_Dropdown _levelDropdown;
 
         private void Start()
         {
+            _levels = GameManager.Instance.Levels;
             _levelDropdown.ClearOptions();
 
             List<TMP_Dropdown.OptionData> options = new();
@@ -20,16 +21,12 @@ namespace Assets.Features.Managers.Scripts
             {
                 options.Add(new()
                 {
-                    text = "Level " + level.Index
+                    text = "Level " + (level.Index + 1).ToString()
                 });
             }
 
             _levelDropdown.AddOptions(options);
-
-            if (_levels.Count > 0)
-            {
-                GameManager.Instance.UpdateSelectedLevel(_levels[0]);
-            }
+            _levelDropdown.value = GameManager.Instance.SelectedIdx;
         }
 
         public void OnLevelSelected()
@@ -38,10 +35,10 @@ namespace Assets.Features.Managers.Scripts
             if (levelIdx < 0 || levelIdx >= _levels.Count) return;
             if (levelIdx != _levels[levelIdx].Index) return;
 
-            GameManager.Instance.UpdateSelectedLevel(_levels[levelIdx]);
+            GameManager.Instance.UpdateSelectedLevel(levelIdx);
         }
 
-        public void StartGame() => GameManager.Instance.StartGame();
+        public void StartGame() => GameManager.Instance.StartLevel();
         public void QuitGame() => GameManager.Instance.QuitGame();
     }
 }

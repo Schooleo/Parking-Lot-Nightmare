@@ -21,7 +21,7 @@ namespace Assets.Features.Board.Scripts
         private Cell[] _cells;
         private int[] _distanceField;
 
-        public event Action<Vector3Int, List<Vector2>> OnCarMoveable;
+        public event Action<Vector3Int, List<Vector2>> CarMoveable;
 
         public BoardModel(LevelDefinition level, Grid grid)
         {
@@ -93,23 +93,9 @@ namespace Assets.Features.Board.Scripts
             foreach (Vector3Int carPos in moveableCars)
             {
                 _cells[carPos.y * _width + carPos.x].moveable = true;
-                OnCarMoveable?.Invoke(
+                CarMoveable?.Invoke(
                     carPos, FindPathToExit(carPos)
                 );
-            }
-        }
-
-        private void PrintDistanceField()
-        {
-            for (int y = _height - 1; y >= 0; y--)
-            {
-                string row = y.ToString() + ": ";
-                for (int x = 0; x < _width; x++)
-                {
-                    row += _distanceField[y * _width + x].ToString();
-                    row += x == _width - 1 ? "" : ", ";
-                }
-                Debug.Log(row);
             }
         }
 
